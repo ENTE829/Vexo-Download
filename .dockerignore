@@ -1,0 +1,14 @@
+# No copiar a la imagen (se reinstalan o no hacen falta en Render).
+node_modules
+downloads
+data
+bin
+Sounds
+.git
+.gitignore
+.env
+.env.example
+*.log
+npm-debug.log*
+.vscode
+.idea

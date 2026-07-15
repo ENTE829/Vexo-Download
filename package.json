@@ -1,0 +1,30 @@
+{
+  "name": "vexo",
+  "version": "1.0.0",
+  "description": "VEXO — Núcleo de descarga de video (YouTube, Instagram, TikTok, Snapchat, Twitch) con yt-dlp.",
+  "type": "module",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js"
+  },
+  "keywords": [
+    "vexo",
+    "video",
+    "downloader",
+    "yt-dlp",
+    "youtube",
+    "instagram",
+    "tiktok"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "archiver": "^8.0.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}

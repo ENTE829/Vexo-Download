@@ -1,0 +1,33 @@
+# Dependencias
+node_modules/
+
+# ffmpeg empaquetado (binario grande ~84MB, no va en el repo).
+# Ver README para instalarlo en /bin.
+bin/
+
+# Entorno
+.env
+
+# Cookies de YouTube para yt-dlp (¡NUNCA subir! son tu sesión de la cuenta)
+cookies.txt
+*.cookies.txt
+
+# Archivos descargados y datos en runtime
+downloads/
+data/
+*.part
+*.ytdl
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/

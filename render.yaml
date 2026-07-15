@@ -1,0 +1,22 @@
+# ==========================================================
+#  VEXO — Blueprint de Render (Infra como código).
+#  Con este archivo, Render configura el servicio solo:
+#  New +  →  Blueprint  →  conecta el repo  →  Apply.
+# ==========================================================
+services:
+  - type: web
+    name: vexo
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: HOST
+        value: 0.0.0.0
+      - key: PYTHON_BIN
+        value: python3
+      - key: REENCODE
+        value: auto
